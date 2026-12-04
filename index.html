@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mech · Assistência veicular sob demanda</title>
+<meta name="description" content="O Mech conecta quem teve um imprevisto no trânsito a mecânicos, guinchos e oficinas por perto. Preço antes de chamar, chegada acompanhada e sem mensalidade.">
+<meta name="theme-color" content="#0A0B0D">
+<link rel="canonical" href="https://mechassistenciaveicular.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Mech">
+<meta property="og:url" content="https://mechassistenciaveicular.com.br/">
+<meta property="og:title" content="Mech · Assistência veicular sob demanda">
+<meta property="og:description" content="Socorro para o seu veículo, na palma da mão. Pneu, bateria, pane seca, chaveiro, reboque e mecânica leve, sem mensalidade.">
+<meta property="og:image" content="https://mechassistenciaveicular.com.br/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mech: socorro para o seu veículo, na palma da mão.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0B0D}a{color:#F2EBE3}a:hover{color:#FF5A4F}
+.w{width:100%;max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.rot{font:600 12px/1 Manrope,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#FF5A4F;margin:0 0 22px;display:flex;align-items:center;gap:14px}.rot::before{content:"";width:28px;height:1px;background:currentColor}
+.sf{font-family:"Instrument Serif",serif;font-weight:400;letter-spacing:-.01em}.it{font-style:italic;color:#FF5A4F}
+.btn{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 30px;border-radius:999px;font:600 15px Manrope,sans-serif;letter-spacing:.04em;text-decoration:none;transition:transform .35s,background .35s,color .35s}.btn:hover{transform:translateY(-2px)}
+.bp{background:#D72420;color:#FFFFFF}.bp:hover{background:#F2EBE3;color:#0A0B0D}.bg{border:1px solid rgba(242,235,227,.28);color:#F2EBE3}.bg:hover{background:#F2EBE3;color:#0A0B0D}
+.lk{color:#C9C3BA;text-decoration:none;background:linear-gradient(#FF5A4F,#FF5A4F) 0 100%/0 1px no-repeat;padding-bottom:3px;transition:background-size .4s,color .3s}.lk:hover{background-size:100% 1px;color:#F2EBE3}
+.tile{transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .45s,background .45s}.tile:hover{transform:translateY(-6px);border-color:#D72420;background:#111317}
+.row{transition:background .35s,padding .35s}.row:hover{background:#111317}
+.phone{width:100%;border-radius:36px;border:7px solid #1C1F25;overflow:hidden;background:#0D1117;box-shadow:0 40px 80px rgba(0,0,0,.55)}.phone img{display:block;width:100%}
+@keyframes up{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}@keyframes flt{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-16px) rotate(1deg)}}@keyframes run{to{transform:translateX(-50%)}}@keyframes desce{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}50.1%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}@keyframes par{from{transform:translateY(70px)}to{transform:translateY(-70px)}}
+.in{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.6s}
+.flt{animation:flt 7s ease-in-out infinite}.trilho{display:flex;width:max-content;animation:run 40s linear infinite}.desce{animation:desce 2.4s ease-in-out infinite}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 30%}.par{animation:par linear both;animation-timeline:view()}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.faq summary::-webkit-details-marker{display:none}.sinal{flex-shrink:0;width:40px;height:40px;border-radius:20px;border:1px solid rgba(242,235,227,.25);display:flex;align-items:center;justify-content:center;font:400 22px Manrope,sans-serif;color:#FF5A4F;transition:transform .35s}.faq[open] .sinal{transform:rotate(45deg)}
+.sem-vt .rv{opacity:0;transform:translateY(32px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.sem-vt .rv.vis{opacity:1;transform:none}
+html{scroll-behavior:smooth}@media (max-width:820px){.menu{display:none!important}}section[id]{scroll-margin-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sem-vt .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div style="font-family: Manrope, sans-serif; color: #F2EBE3; background: #0A0B0D; width: 100%; overflow: hidden">
+
+  <!-- NAV -->
+  <header style="position: sticky; top: 0; z-index: 10; background: rgba(10,11,13,0.82); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(242,235,227,0.08)">
+    <nav class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 18px; padding-bottom: 18px">
+      <a href="#topo" style="display: flex; align-items: center; gap: 10px" aria-label="Mech, início">
+        <img src="img/mech-mascote.webp" alt="" style="height: 34px">
+        <img src="img/mech-nome.webp" alt="Mech" style="height: 26px">
+      </a>
+      <div class="menu" style="display: flex; gap: 30px; flex-wrap: wrap; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase">
+        <a class="lk" href="#manifesto">O problema</a>
+        <a class="lk" href="#como">Como funciona</a>
+        <a class="lk" href="#app">O app</a>
+        <a class="lk" href="#parceiros">Parceiros</a>
+        <a class="lk" href="#equipe">Equipe</a>
+      </div>
+      <a class="btn bg" href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Apresenta%C3%A7%C3%A3o-Mech.pdf" style="height: 44px; padding: 0 22px; font-size: 13px">Apresentação</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="topo" class="w" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px; padding-top: 96px; padding-bottom: 64px; min-height: 760px; box-sizing: border-box">
+    <div style="flex: 1 1 600px; min-width: 0">
+      <p class="rot in">Assistência veicular sob demanda</p>
+      <h1 class="sf in d1" style="font-size: clamp(56px, 8vw, 116px); line-height: 0.95; margin: 0">Socorro para o seu veículo, <span class="it">na palma da mão.</span></h1>
+      <p class="in d2" style="font-size: 19px; line-height: 1.7; color: #A9A39A; margin: 32px 0 0; max-width: 540px">O Mech conecta quem teve um imprevisto no trânsito a mecânicos, guinchos e oficinas por perto. Preço antes de chamar, chegada acompanhada em tempo real e nada de mensalidade.</p>
+      <div class="in d3" style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 40px">
+        <a class="btn bp" href="#como">Como funciona <span aria-hidden="true">→</span></a>
+        <a class="btn bg" href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular">Ver o projeto</a>
+      </div>
+    </div>
+    <div class="in d4" style="flex: 1 1 400px; position: relative; display: flex; justify-content: center; align-items: center; min-height: 560px; min-width: 0">
+      <div style="position: absolute; width: 440px; height: 440px; border-radius: 50%; border: 1px solid rgba(242,235,227,0.1)"></div>
+      <div style="position: absolute; width: 320px; height: 320px; border-radius: 50%; border: 1px solid rgba(215,36,32,0.35)"></div>
+      <img class="flt" src="img/mech-mascote.webp" alt="Mascote do Mech: um mecânico correndo com uma chave inglesa" style="position: relative; width: 78%; max-width: 420px">
+    </div>
+  </section>
+
+  <div class="w" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; padding-bottom: 48px; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #A9A39A">
+    <span>Prestadores por perto</span><span>Preço antes de confirmar</span><span>Sem mensalidade</span>
+    <span style="display: flex; align-items: center; gap: 12px">Role <span style="display: block; width: 1px; height: 40px; background: rgba(242,235,227,0.15); overflow: hidden"><span class="desce" style="display: block; width: 1px; height: 40px; background: #FF5A4F"></span></span></span>
+  </div>
+
+  <!-- FAIXA DE SERVIÇOS -->
+  <div style="border-top: 1px solid rgba(242,235,227,0.1); border-bottom: 1px solid rgba(242,235,227,0.1); padding: 26px 0; overflow: hidden" aria-label="Serviços: pneu, bateria, pane seca, chaveiro, reboque e mecânica leve">
+    <div class="trilho sf" aria-hidden="true" style="font-size: 46px; font-style: italic; gap: 48px; white-space: nowrap">
+      <span>Pneu</span><span style="color: #D72420">✦</span><span>Bateria</span><span style="color: #D72420">✦</span><span>Pane seca</span><span style="color: #D72420">✦</span><span>Chaveiro</span><span style="color: #D72420">✦</span><span>Reboque</span><span style="color: #D72420">✦</span><span>Mecânica leve</span><span style="color: #D72420">✦</span>
+      <span>Pneu</span><span style="color: #D72420">✦</span><span>Bateria</span><span style="color: #D72420">✦</span><span>Pane seca</span><span style="color: #D72420">✦</span><span>Chaveiro</span><span style="color: #D72420">✦</span><span>Reboque</span><span style="color: #D72420">✦</span><span>Mecânica leve</span><span style="color: #D72420">✦</span>
+    </div>
+  </div>
+
+  <!-- MANIFESTO / PROBLEMA -->
+  <section id="manifesto" class="w" style="padding-top: 140px; padding-bottom: 80px">
+    <p class="rot rv">O problema</p>
+    <h2 class="sf rv" style="font-size: clamp(40px, 5.4vw, 76px); line-height: 1.04; margin: 0; max-width: 1000px">Ninguém escolhe a hora da pane. <span class="it">Mas dá para escolher como ser atendido.</span></h2>
+    <div style="margin-top: 72px; border-top: 1px solid rgba(242,235,227,0.12)">
+      <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 24px; padding: 34px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+        <span class="sf" style="flex: 0 0 90px; font-size: 26px; color: #FF5A4F">01</span>
+        <h3 class="sf" style="flex: 1 1 320px; font-size: 36px; margin: 0">Espera sem previsão</h3>
+        <p style="flex: 1 1 380px; font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0">Você liga, espera e não sabe se a ajuda chega em 20 minutos ou em 2 horas.</p>
+      </div>
+      <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 24px; padding: 34px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+        <span class="sf" style="flex: 0 0 90px; font-size: 26px; color: #FF5A4F">02</span>
+        <h3 class="sf" style="flex: 1 1 320px; font-size: 36px; margin: 0">Mensalidade fixa</h3>
+        <p style="flex: 1 1 380px; font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0">Seguro e associação cobram todo mês, mesmo de quem quase nunca precisa de socorro.</p>
+      </div>
+      <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 24px; padding: 34px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+        <span class="sf" style="flex: 0 0 90px; font-size: 26px; color: #FF5A4F">03</span>
+        <h3 class="sf" style="flex: 1 1 320px; font-size: 36px; margin: 0">Preço só na chegada</h3>
+        <p style="flex: 1 1 380px; font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0">No contato informal não há padrão: o valor aparece quando o serviço já está feito.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NÚMEROS -->
+  <section class="w" style="padding-top: 60px; padding-bottom: 140px">
+    <p class="rot rv">O mercado</p>
+    <div style="display: flex; flex-wrap: wrap; border-top: 1px solid rgba(242,235,227,0.12)">
+      <div class="rv" style="flex: 1 1 260px; padding: 40px 28px 0 0">
+        <p class="sf" style="font-size: 96px; line-height: 1; margin: 0">124<span class="it" style="font-size: 48px"> mi</span></p>
+        <p style="font-size: 16px; line-height: 1.6; color: #A9A39A; margin: 16px 0 0">veículos registrados no Brasil</p>
+        <p style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8E887F; margin: 14px 0 0">Senatran, 2026</p>
+      </div>
+      <div class="rv" style="flex: 1 1 260px; padding: 40px 28px 0 0">
+        <p class="sf" style="font-size: 96px; line-height: 1; margin: 0">71<span class="it" style="font-size: 48px">%</span></p>
+        <p style="font-size: 16px; line-height: 1.6; color: #A9A39A; margin: 16px 0 0">dos carros sem seguro, cerca de 44 milhões</p>
+        <p style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8E887F; margin: 14px 0 0">CNseg, julho de 2026</p>
+      </div>
+      <div class="rv" style="flex: 1 1 260px; padding: 40px 28px 0 0">
+        <p class="sf" style="font-size: 96px; line-height: 1; margin: 0">11<span class="it" style="font-size: 48px"> anos</span></p>
+        <p style="font-size: 16px; line-height: 1.6; color: #A9A39A; margin: 16px 0 0">e 5 meses: idade média dos carros nas ruas</p>
+        <p style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8E887F; margin: 14px 0 0">Sindipeças, 2026</p>
+      </div>
+      <div class="rv" style="flex: 1 1 260px; padding: 40px 0 0 0">
+        <p class="sf" style="font-size: 96px; line-height: 1; margin: 0">38<span class="it" style="font-size: 48px"> mi</span></p>
+        <p style="font-size: 16px; line-height: 1.6; color: #A9A39A; margin: 16px 0 0">de motos em circulação, alta de quase 50% desde 2017</p>
+        <p style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8E887F; margin: 14px 0 0">Abraciclo, 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como" style="background: #F2EBE3; color: #0A0B0D">
+    <div class="w" style="display: flex; flex-wrap: wrap; gap: 64px; padding-top: 130px; padding-bottom: 130px">
+      <div style="flex: 1 1 360px">
+        <p class="rot rv" style="color: #B3261E">Como funciona</p>
+        <h2 class="sf rv" style="font-size: clamp(44px, 5vw, 72px); line-height: 1; margin: 0">Três toques entre a pane <span style="font-style: italic; color: #B3261E">e a ajuda.</span></h2>
+        <p class="rv" style="font-size: 17px; line-height: 1.7; color: #4A4640; margin: 28px 0 0; max-width: 420px">Do pedido à chegada, você sabe quem vem, quanto custa e onde o prestador está.</p>
+      </div>
+      <div style="flex: 1 1 520px; display: flex; flex-direction: column">
+        <div class="rv" style="display: flex; gap: 28px; padding: 30px 0; border-top: 1px solid rgba(10,11,13,0.15)">
+          <span class="sf" style="font-size: 64px; line-height: 0.9; font-style: italic; color: #B3261E; flex: 0 0 70px">1</span>
+          <div><h3 class="sf" style="font-size: 32px; margin: 0">Escolha o problema</h3><p style="font-size: 16px; line-height: 1.7; color: #4A4640; margin: 8px 0 0">Pneu, bateria, pane seca, chaveiro, reboque ou mecânica leve. Não sabe o que é? Descreva com suas palavras.</p></div>
+        </div>
+        <div class="rv" style="display: flex; gap: 28px; padding: 30px 0; border-top: 1px solid rgba(10,11,13,0.15)">
+          <span class="sf" style="font-size: 64px; line-height: 0.9; font-style: italic; color: #B3261E; flex: 0 0 70px">2</span>
+          <div><h3 class="sf" style="font-size: 32px; margin: 0">Veja quem está perto</h3><p style="font-size: 16px; line-height: 1.7; color: #4A4640; margin: 8px 0 0">Mecânicos e oficinas disponíveis na sua região, com distância e preço antes de confirmar.</p></div>
+        </div>
+        <div class="rv" style="display: flex; gap: 28px; padding: 30px 0; border-top: 1px solid rgba(10,11,13,0.15); border-bottom: 1px solid rgba(10,11,13,0.15)">
+          <span class="sf" style="font-size: 64px; line-height: 0.9; font-style: italic; color: #B3261E; flex: 0 0 70px">3</span>
+          <div><h3 class="sf" style="font-size: 32px; margin: 0">Acompanhe até resolver</h3><p style="font-size: 16px; line-height: 1.7; color: #4A4640; margin: 8px 0 0">Siga o prestador no mapa, converse pelo chat e confirme a chegada com o seu código de 4 dígitos.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O APP -->
+  <section id="app" class="w" style="padding-top: 140px; padding-bottom: 120px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+      <div style="flex: 1 1 520px">
+        <p class="rot rv">O app</p>
+        <h2 class="sf rv" style="font-size: clamp(44px, 5.4vw, 76px); line-height: 1; margin: 0">Feito para usar com pressa, <span class="it">até no acostamento.</span></h2>
+      </div>
+      <p class="rv" style="flex: 0 1 380px; font-size: 16px; line-height: 1.7; color: #A9A39A; margin: 0">Telas reais da versão atual, no tema escuro que o app usa por padrão.</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; margin-top: 80px; justify-content: center; align-items: flex-start">
+      <figure class="par" style="flex: 1 1 220px; max-width: 265px; margin: 0">
+        <div class="phone"><img src="img/tela-home.webp" alt="Tela inicial com os tipos de problema"></div>
+        <figcaption style="margin-top: 20px"><span class="sf" style="font-size: 26px">Pedir ajuda</span><br><span style="font-size: 14px; color: #A9A39A">Escolha o problema ou toque em Pedir ajuda agora</span></figcaption>
+      </figure>
+      <figure style="flex: 1 1 220px; max-width: 265px; margin: 80px 0 0">
+        <div class="phone"><img src="img/tela-busca.webp" alt="Tela Buscar com oficinas e mecânicos, filtros e preços"></div>
+        <figcaption style="margin-top: 20px"><span class="sf" style="font-size: 26px">Buscar</span><br><span style="font-size: 14px; color: #A9A39A">Compare oficinas e mecânicos por serviço e preço</span></figcaption>
+      </figure>
+      <figure class="par" style="flex: 1 1 220px; max-width: 265px; margin: 0">
+        <div class="phone"><img src="img/tela-prestador.webp" alt="Detalhe de uma oficina com serviços e preços"></div>
+        <figcaption style="margin-top: 20px"><span class="sf" style="font-size: 26px">Escolher quem chamar</span><br><span style="font-size: 14px; color: #A9A39A">Serviços, preço e distância antes de pedir</span></figcaption>
+      </figure>
+      <figure style="flex: 1 1 220px; max-width: 265px; margin: 80px 0 0">
+        <div class="phone"><img src="img/tela-chamados.webp" alt="Painel do parceiro com disponibilidade e chamados"></div>
+        <figcaption style="margin-top: 20px"><span class="sf" style="font-size: 26px">Painel do parceiro</span><br><span style="font-size: 14px; color: #A9A39A">Chamados perto de você, atualizando sozinhos</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS + COMPARATIVO -->
+  <section class="w" style="padding-top: 60px; padding-bottom: 140px">
+    <p class="rot rv">Serviços</p>
+    <h2 class="sf rv" style="font-size: clamp(40px, 4.6vw, 64px); line-height: 1.04; margin: 0 0 56px; max-width: 820px">Do pneu furado ao guincho, <span class="it">para carros e motos.</span></h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <div class="tile rv" style="flex: 1 1 340px; border: 1px solid rgba(242,235,227,0.12); border-radius: 22px; padding: 30px"><p style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #FF5A4F; margin: 0">01</p><h3 class="sf" style="font-size: 34px; margin: 18px 0 6px">Pneu</h3><p style="font-size: 15px; color: #A9A39A; margin: 0">Troca ou reparo no local</p></div>
+      <div class="tile rv" style="flex: 1 1 340px; border: 1px solid rgba(242,235,227,0.12); border-radius: 22px; padding: 30px"><p style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #FF5A4F; margin: 0">02</p><h3 class="sf" style="font-size: 34px; margin: 18px 0 6px">Bateria</h3><p style="font-size: 15px; color: #A9A39A; margin: 0">Carga ou troca da bateria</p></div>
+      <div class="tile rv" style="flex: 1 1 340px; border: 1px solid rgba(242,235,227,0.12); border-radius: 22px; padding: 30px"><p style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #FF5A4F; margin: 0">03</p><h3 class="sf" style="font-size: 34px; margin: 18px 0 6px">Pane seca</h3><p style="font-size: 15px; color: #A9A39A; margin: 0">Combustível levado até você</p></div>
+      <div class="tile rv" style="flex: 1 1 340px; border: 1px solid rgba(242,235,227,0.12); border-radius: 22px; padding: 30px"><p style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #FF5A4F; margin: 0">04</p><h3 class="sf" style="font-size: 34px; margin: 18px 0 6px">Chaveiro</h3><p style="font-size: 15px; color: #A9A39A; margin: 0">Abertura do veículo e chaves</p></div>
+      <div class="tile rv" style="flex: 1 1 340px; border: 1px solid rgba(242,235,227,0.12); border-radius: 22px; padding: 30px"><p style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #FF5A4F; margin: 0">05</p><h3 class="sf" style="font-size: 34px; margin: 18px 0 6px">Reboque</h3><p style="font-size: 15px; color: #A9A39A; margin: 0">Guincho até a oficina</p></div>
+      <div class="tile rv" style="flex: 1 1 340px; border: 1px solid rgba(242,235,227,0.12); border-radius: 22px; padding: 30px"><p style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #FF5A4F; margin: 0">06</p><h3 class="sf" style="font-size: 34px; margin: 18px 0 6px">Mecânica leve</h3><p style="font-size: 15px; color: #A9A39A; margin: 0">Reparo rápido no local</p></div>
+    </div>
+
+    <h3 class="sf rv" style="font-size: 40px; margin: 110px 0 28px">Mech, seguradora <span class="it">ou contato informal?</span></h3>
+    <div class="rv" style="overflow-x: auto">
+      <table style="width: 100%; min-width: 760px; border-collapse: collapse; font-size: 15px; line-height: 1.6">
+        <thead>
+          <tr style="text-align: left; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase">
+            <th style="padding: 0 20px 18px 0; color: #8E887F; font-weight: 600">Critério</th>
+            <th style="padding: 0 20px 18px; color: #FF5A4F; font-weight: 700">Mech</th>
+            <th style="padding: 0 20px 18px; color: #8E887F; font-weight: 600">Seguradora / associação</th>
+            <th style="padding: 0 0 18px 20px; color: #8E887F; font-weight: 600">Contato informal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-top: 1px solid rgba(242,235,227,0.12)"><td class="sf" style="padding: 22px 20px 22px 0; font-size: 22px">Como pede</td><td style="padding: 22px 20px">Pelo app, na hora</td><td style="padding: 22px 20px; color: #A9A39A">Central telefônica</td><td style="padding: 22px 0 22px 20px; color: #A9A39A">Ligação ou WhatsApp</td></tr>
+          <tr style="border-top: 1px solid rgba(242,235,227,0.12)"><td class="sf" style="padding: 22px 20px 22px 0; font-size: 22px">Quanto custa</td><td style="padding: 22px 20px">Por uso, sem mensalidade</td><td style="padding: 22px 20px; color: #A9A39A">Mensalidade ou anuidade</td><td style="padding: 22px 0 22px 20px; color: #A9A39A">Sem padrão</td></tr>
+          <tr style="border-top: 1px solid rgba(242,235,227,0.12)"><td class="sf" style="padding: 22px 20px 22px 0; font-size: 22px">O que você vê</td><td style="padding: 22px 20px">Preço antes, mapa em tempo real</td><td style="padding: 22px 20px; color: #A9A39A">Guincho e socorro básico</td><td style="padding: 22px 0 22px 20px; color: #A9A39A">Nenhuma garantia</td></tr>
+          <tr style="border-top: 1px solid rgba(242,235,227,0.12); border-bottom: 1px solid rgba(242,235,227,0.12)"><td class="sf" style="padding: 22px 20px 22px 0; font-size: 22px">Quem pode usar</td><td style="padding: 22px 20px">Qualquer motorista</td><td style="padding: 22px 20px; color: #A9A39A">Só segurado ou associado</td><td style="padding: 22px 0 22px 20px; color: #A9A39A">Quem tiver o contato</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- PARCEIROS -->
+  <section id="parceiros" style="background: #D72420; color: #FFFFFF">
+    <div class="w" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center; padding-top: 120px; padding-bottom: 120px">
+      <div style="flex: 1 1 520px; min-width: 0">
+        <p class="rot rv" style="color: #FFFFFF">Para mecânicos e oficinas</p>
+        <h2 class="sf rv" style="font-size: clamp(44px, 5.4vw, 76px); line-height: 1; margin: 0">Mais clientes <span style="font-style: italic">no horário que hoje fica parado.</span></h2>
+        <p class="rv" style="font-size: 18px; line-height: 1.7; margin: 28px 0 0; max-width: 520px">Guinchos autônomos, mecânicos móveis, borracharias, chaveiros e oficinas recebem chamados de motoristas por perto, direto no celular.</p>
+      </div>
+      <div style="flex: 1 1 400px; min-width: 0">
+        <div class="rv" style="padding: 24px 0; border-top: 1px solid rgba(255,255,255,0.35)"><p class="sf" style="font-size: 28px; margin: 0">Fique disponível quando quiser</p><p style="font-size: 15px; line-height: 1.6; margin: 6px 0 0">Um toque liga e desliga o recebimento de chamados.</p></div>
+        <div class="rv" style="padding: 24px 0; border-top: 1px solid rgba(255,255,255,0.35)"><p class="sf" style="font-size: 28px; margin: 0">Você define serviços e preços</p><p style="font-size: 15px; line-height: 1.6; margin: 6px 0 0">É o que o cliente vê na busca antes de chamar.</p></div>
+        <div class="rv" style="padding: 24px 0; border-top: 1px solid rgba(255,255,255,0.35); border-bottom: 1px solid rgba(255,255,255,0.35)"><p class="sf" style="font-size: 28px; margin: 0">Chegada confirmada</p><p style="font-size: 15px; line-height: 1.6; margin: 6px 0 0">O código de 4 dígitos do cliente garante que é o atendimento certo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section id="equipe" class="w" style="padding-top: 140px; padding-bottom: 100px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 56px">
+      <div><p class="rot rv">Equipe</p><h2 class="sf rv" style="font-size: clamp(44px, 5.4vw, 76px); line-height: 1; margin: 0">Quem faz <span class="it">o Mech.</span></h2></div>
+      <p class="rv" style="flex: 0 1 420px; font-size: 15px; line-height: 1.7; color: #A9A39A; margin: 0">React Native com Expo no app, Node.js e Express na API, MySQL no banco e Stripe nos pagamentos.</p>
+    </div>
+    <div style="border-top: 1px solid rgba(242,235,227,0.12)">
+      
+        <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <p class="sf" style="flex: 1 1 300px; font-size: 34px; margin: 0">Vinicius Silveira</p>
+          <a class="lk" href="https://github.com/viniciussdudu" style="flex: 0 0 180px; font-size: 13px; letter-spacing: 0.08em">@viniciussdudu</a>
+          <p style="flex: 1 1 420px; font-size: 15px; line-height: 1.65; color: #A9A39A; margin: 0">Arquitetura base, mapa de prestadores, rastreamento e estimativa de chegada, gestão de branches e documentação.</p>
+        </div>
+        <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <p class="sf" style="flex: 1 1 300px; font-size: 34px; margin: 0">Arthur Bispo</p>
+          <a class="lk" href="https://github.com/bispo047" style="flex: 0 0 180px; font-size: 13px; letter-spacing: 0.08em">@bispo047</a>
+          <p style="flex: 1 1 420px; font-size: 15px; line-height: 1.65; color: #A9A39A; margin: 0">Tela inicial e seleção de categorias, cadastro e acompanhamento de veículos, revisão do frontend e identidade visual, revisões de PRs.</p>
+        </div>
+        <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <p class="sf" style="flex: 1 1 300px; font-size: 34px; margin: 0">Klaus Henrique</p>
+          <a class="lk" href="https://github.com/Klaus1215" style="flex: 0 0 180px; font-size: 13px; letter-spacing: 0.08em">@Klaus1215</a>
+          <p style="flex: 1 1 420px; font-size: 15px; line-height: 1.65; color: #A9A39A; margin: 0">Solicitação de assistência, tela de atendimentos, configurações, foto de perfil e revisões de PRs.</p>
+        </div>
+        <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <p class="sf" style="flex: 1 1 300px; font-size: 34px; margin: 0">Daniel Vinicius</p>
+          <a class="lk" href="https://github.com/DrEggman00" style="flex: 0 0 180px; font-size: 13px; letter-spacing: 0.08em">@DrEggman00</a>
+          <p style="flex: 1 1 420px; font-size: 15px; line-height: 1.65; color: #A9A39A; margin: 0">Listagem de mecânicos, perfil do prestador, cadastro de serviços e revisões de código.</p>
+        </div>
+        <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <p class="sf" style="flex: 1 1 300px; font-size: 34px; margin: 0">Thiago Soares</p>
+          <a class="lk" href="https://github.com/Soares314" style="flex: 0 0 180px; font-size: 13px; letter-spacing: 0.08em">@Soares314</a>
+          <p style="flex: 1 1 420px; font-size: 15px; line-height: 1.65; color: #A9A39A; margin: 0">Pagamentos com Stripe, cadastro e listagem de cartões, checkout e fluxo de acompanhamento.</p>
+        </div>
+        <div class="row rv" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <p class="sf" style="flex: 1 1 300px; font-size: 34px; margin: 0">Samara Coelho</p>
+          <a class="lk" href="https://github.com/SamaraCdS-UFT" style="flex: 0 0 180px; font-size: 13px; letter-spacing: 0.08em">@SamaraCdS-UFT</a>
+          <p style="flex: 1 1 420px; font-size: 15px; line-height: 1.65; color: #A9A39A; margin: 0">Recuperação de senha, cadastro de cliente e prestador, edição de perfil e chat de suporte.</p>
+        </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="w" style="max-width: 980px; padding-top: 60px; padding-bottom: 140px">
+    <p class="rot rv">Dúvidas</p>
+    <h2 class="sf rv" style="font-size: clamp(40px, 4.6vw, 64px); line-height: 1; margin: 0 0 48px">Perguntas <span class="it">frequentes.</span></h2>
+    <div style="border-top: 1px solid rgba(242,235,227,0.12)">
+      
+        <details class="faq" open style="border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 0; cursor: pointer; list-style: none">
+            <span class="sf" style="font-size: 28px; line-height: 1.25">Preciso pagar mensalidade?</span>
+            <span class="sinal" aria-hidden="true">+</span>
+          </summary>
+          <p style="font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0; padding: 0 64px 30px 0">Não. Você paga só pelo atendimento que pedir, com o preço mostrado antes de confirmar.</p>
+        </details>
+        <details class="faq" style="border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 0; cursor: pointer; list-style: none">
+            <span class="sf" style="font-size: 28px; line-height: 1.25">Quais problemas o Mech resolve?</span>
+            <span class="sinal" aria-hidden="true">+</span>
+          </summary>
+          <p style="font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0; padding: 0 64px 30px 0">Pneu, bateria, pane seca, chaveiro, reboque e mecânica leve, para carros e motos. Se não souber o que houve, dá para descrever o problema com suas palavras.</p>
+        </details>
+        <details class="faq" style="border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 0; cursor: pointer; list-style: none">
+            <span class="sf" style="font-size: 28px; line-height: 1.25">Como sei que quem chegou é o prestador certo?</span>
+            <span class="sinal" aria-hidden="true">+</span>
+          </summary>
+          <p style="font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0; padding: 0 64px 30px 0">Cada cliente tem um código de confirmação de 4 dígitos. Na chegada, você informa o código e o prestador confere no app dele antes de começar.</p>
+        </details>
+        <details class="faq" style="border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 0; cursor: pointer; list-style: none">
+            <span class="sf" style="font-size: 28px; line-height: 1.25">Como pago?</span>
+            <span class="sinal" aria-hidden="true">+</span>
+          </summary>
+          <p style="font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0; padding: 0 64px 30px 0">Com cartão, pelo próprio app. Os cartões ficam salvos com segurança no Stripe.</p>
+        </details>
+        <details class="faq" style="border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 0; cursor: pointer; list-style: none">
+            <span class="sf" style="font-size: 28px; line-height: 1.25">Sou mecânico ou tenho oficina. Como entro?</span>
+            <span class="sinal" aria-hidden="true">+</span>
+          </summary>
+          <p style="font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0; padding: 0 64px 30px 0">Crie a conta no app escolhendo Mecânico autônomo ou Oficina / Empresa, cadastre seus serviços e preços e fique disponível para receber chamados.</p>
+        </details>
+        <details class="faq" style="border-bottom: 1px solid rgba(242,235,227,0.12)">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 0; cursor: pointer; list-style: none">
+            <span class="sf" style="font-size: 28px; line-height: 1.25">O app já está disponível?</span>
+            <span class="sinal" aria-hidden="true">+</span>
+          </summary>
+          <p style="font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0; padding: 0 64px 30px 0">O Mech está em desenvolvimento como projeto da UFT. A versão de testes para Android (APK) e o código estão no GitHub do projeto.</p>
+        </details>
+    </div>
+  </section>
+
+  <!-- CHAMADA FINAL -->
+  <section style="border-top: 1px solid rgba(242,235,227,0.1)">
+    <div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 48px; padding-top: 120px; padding-bottom: 120px">
+      <h2 class="sf rv" style="flex: 1 1 560px; font-size: clamp(56px, 8vw, 120px); line-height: 0.95; margin: 0">Conheça <span class="it">o Mech.</span></h2>
+      <div class="rv" style="flex: 0 1 380px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+        <p style="font-size: 17px; line-height: 1.7; color: #A9A39A; margin: 0 0 10px">Veja a apresentação completa do projeto ou explore o código no GitHub.</p>
+        <a class="btn bp" href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Apresenta%C3%A7%C3%A3o-Mech.pdf">Ver a apresentação <span aria-hidden="true">→</span></a>
+        <a class="btn bg" href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular">Código no GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer style="border-top: 1px solid rgba(242,235,227,0.1)">
+    <div class="w" style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; padding-top: 56px; padding-bottom: 56px">
+      <div style="flex: 1 1 320px">
+        <img src="img/mech-completa.webp" alt="Mech: assistência veicular" style="width: 150px">
+        <p style="font-size: 13px; line-height: 1.8; color: #A9A39A; margin: 20px 0 0">Projeto de Sistemas 2026.2 · Ciência da Computação<br>Universidade Federal do Tocantins, Campus Palmas<br>Professor Edeilson Milhomem da Silva</p>
+      </div>
+      <div style="flex: 1 1 420px; font-size: 12px; line-height: 1.8; color: #A9A39A">
+        <p style="font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: #F2EBE3; margin: 0 0 10px">Fontes dos números</p>
+        <p style="margin: 0">Senatran, frota registrada, 2026 · CNseg, frota segurada, julho de 2026 · Sindipeças, Relatório da Frota Circulante 2026 · Abraciclo, frota de motocicletas, 1º semestre de 2026</p>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+// Navegadores sem animação ligada à rolagem (ex.: Firefox): revela os blocos ao entrar na tela.
+if (!(window.CSS && CSS.supports('animation-timeline: view()')) && 'IntersectionObserver' in window) {
+  document.documentElement.classList.add('sem-vt');
+  var obs = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) { if (i.isIntersecting) { i.target.classList.add('vis'); obs.unobserve(i.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.rv').forEach(function (el) { obs.observe(el); });
+}
+</script>
+</body>
+</html>
