@@ -319,3 +319,5 @@ img[width][height]{height:auto}
 .rv.vis{opacity:1;transform:none}
 .sem-js .rv{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}.h1-anim .pal>span{transform:none}.progresso{display:none}}
+.pessoa .papel{color:#D9D3CA;font-size:15px;font-weight:600}
+.selo-p{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.04em;color:#fff;background:var(--vermelho);border-radius:999px;padding:5px 12px}
